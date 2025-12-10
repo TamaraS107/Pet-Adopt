@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #1f2937;
+  height: 15vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+}
+
+.btnAdote {
+  background-color: #f97415;
+  color: #ffffff;
+  width: 8%;
+  height: 5vh;
+  font-size: 1.25rem;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+}
+
+#nomeDoPet {
+  color: #F97415;
+  font-weight: 700;
+  font-size: 3.75rem;
+}/*# sourceMappingURL=style.css.map */
